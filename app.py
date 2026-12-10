@@ -1,3 +1,4 @@
+# KR2: Lebedeva
 import os
 import socket
 
